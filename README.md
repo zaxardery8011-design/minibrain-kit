@@ -1,5 +1,9 @@
 # minibrain-kit
 
+> **現在的定位：** 這個 repo 保留作參考，不再加新內容。要看新版「AI 教 AI、一步一步帶你用起來」的教學，請到 [goai-ai-teaches-ai](https://github.com/zaxardery8011-design/goai-ai-teaches-ai)。
+>
+> **Current status:** kept for reference; no new content is planned here. For the newer step-by-step guide where AI teaches you to use AI, see [goai-ai-teaches-ai](https://github.com/zaxardery8011-design/goai-ai-teaches-ai).
+
 學員資料包：隊長（焊接廠老闆）**怎麼用開源**。不是主腦、不是 AIWFF、不附 binary。
 
 三條線，不要混：
