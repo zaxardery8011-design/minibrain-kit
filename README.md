@@ -4,7 +4,7 @@
 >
 > **Current status:** kept for reference; no new content is planned here. For the newer step-by-step guide where AI teaches you to use AI, see [goai-ai-teaches-ai](https://github.com/zaxardery8011-design/goai-ai-teaches-ai).
 
-學員資料包：隊長（焊接廠老闆）**怎麼用開源**。不是主腦、不是 AIWFF、不附 binary。
+學員資料包：隊長（小型製造業的老闆）**怎麼用開源**。不是主腦、不是 AIWFF、不附 binary。
 
 三條線，不要混：
 
